@@ -1,0 +1,11 @@
+
+[smithbridge]
+source_api_key = ""
+source_base_url = "https://api.source.example"
+target_api_key = ""
+target_base_url = "https://api.target.example"
+project = "demo"
+since = "2025-01-01"
+until = "2025-09-30"
+batch = 500
+dry_run = true
