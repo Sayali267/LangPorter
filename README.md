@@ -2,7 +2,7 @@
 # LangPorter – LangSmith Migrator (Original & Recruiter-Ready)
 
 **Unique repo** that migrates data between LangSmith workspaces (cloud or self-hosted) with a modern CLI.
-This codebase is original and not a fork; any conceptual inspiration is acknowledged in the license.
+This codebase is original; any conceptual inspiration is acknowledged in the license.
 
 ## Install (editable) & Run
 ```bash
