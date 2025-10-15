@@ -53,6 +53,5 @@ dry_run = true
 
 ## Demo
 - 📽️ See `docs/demo/DEMO_SCRIPT.md` for a 60-second walkthrough script.
-- Replace with your own GIF/MP4 recorded run (put it in `docs/demo/`).
 - Example embedding:
   ![Demo](docs/demo/demo.gif)
